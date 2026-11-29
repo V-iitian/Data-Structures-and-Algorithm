@@ -10,6 +10,7 @@
  */
 class Solution {
 public:
+// actually we don't need three pointers you can do it with two only i used one extra 
     ListNode* reverseList(ListNode* head) {
         ListNode* temp1 = NULL;
         ListNode* temp3;
@@ -26,3 +27,4 @@ public:
         return head;
     }
 };
+// there's also one more method you can use stack to do this problem easiy using stack store all the values and change the value at each node according to the value on the top of the stack (as stack is a LIFO data structure)
